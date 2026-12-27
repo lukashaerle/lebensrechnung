@@ -1,0 +1,258 @@
+{
+ "id": "080-25-stunden-kleiderschrank",
+ "title": "25 Stunden Kleiderschrank",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 5 Min., 300 Tage",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 22
+ },
+ "hooks": [
+  "Du verlierst 25 Stunden vor dem Schrank.",
+  "Rechne mal: Schrank kostet dich 25 Stunden.",
+  "Schon 5 Minuten Schrank kosten dich 25 Stunden."
+ ],
+ "hookText": [
+  "25 Stunden",
+  "vor dem *Schrank*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du verlierst 25 Stunden vor dem Schrank.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 25,
+    "unit": "Stunden im Jahr",
+    "top": "SCHRANK"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "25"
+  },
+  {
+   "vo": "Jeden Morgen stehst du ganze 5 Minuten davor.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 5,
+    "unit": "Minuten pro Morgen"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Das passiert an 300 Tagen im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 300,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 1500 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1500,
+    "unit": "Minuten im Jahr",
+    "chips": [
+     {
+      "label": "5 Min. × 300 Tage",
+      "value": "1500"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Geteilt durch 60 sind das 25 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "1500 min",
+     "label": "im Jahr"
+    },
+    "right": {
+     "value": "25 h",
+     "label": "vorm Schrank"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   },
+   "key": "25",
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Das sind über 3 Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind über",
+     "*3 Arbeitstage.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Mit 3 Minuten wären es nur 15 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "5 Min./Tag",
+      "value": 25,
+      "hi": false
+     },
+     {
+      "label": "3 Min./Tag",
+      "value": 15,
+      "hi": true
+     }
+    ],
+    "unit": "h"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "15"
+  },
+  {
+   "vo": "Du sparst 10 Stunden im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 10,
+    "unit": "Stunden gespart"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "stamp": "-10 STUNDEN"
+  },
+  {
+   "vo": "In 10 Jahren sind das 100 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "10 h",
+     "label": "1 Jahr"
+    },
+    "right": {
+     "value": "100 h",
+     "label": "10 Jahre"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "key": "100"
+  },
+  {
+   "vo": "Über 12 Arbeitstage nur fürs Überlegen.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Über *12 Arbeitstage*",
+     "nur fürs",
+     "Überlegen."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Der Trick: Leg abends dein Outfit raus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Der Trick:",
+     "Leg abends dein",
+     "*Outfit* raus."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer steht am längsten vorm Schrank?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer steht am",
+     "längsten",
+     "vorm *Schrank?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
