@@ -19,5 +19,6 @@
   "style": "rechnung",
   "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten.",
   "postId": "2f1e0b87-b827-44fe-b921-eedd7d684f5f",
-  "youtubePostId": "2f1e0b87-b827-44fe-b921-eedd7d684f5f"
+  "youtubePostId": "2f1e0b87-b827-44fe-b921-eedd7d684f5f",
+  "youtube": "https://www.youtube.com/watch?v=NG8XDG1x9i0"
 }
