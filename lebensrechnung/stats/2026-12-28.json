@@ -1,13 +1,11 @@
 {
  "datum": "2026-12-28",
  "zeitraum": "2026-12-22 bis 2026-12-28",
- "unklar": [
-  "073-23-stunden-parkplatzsuche: noch nicht auf TikTok (dort für 28.12.2026, 21:00 Uhr geplant), tiktok daher null"
- ],
+ "unklar": [],
  "quellen": {
-  "tiktok": "TikTok Studio am PC, 28.12.2026 ca. 19:30, 63 Einträge; genaue Werte, 004 stand bisher gerundet auf 23500",
-  "instagram": "Instagram am PC, 28.12.2026 ca. 19:27, 64 Einträge",
-  "youtube": "YouTube Studio am PC, 28.12.2026 ca. 19:30, 63 Einträge; 001 bis 007, 009, 011 bis 013 und 016 jetzt mit YouTube-Werten (in der letzten Datei null), ihr total steigt dadurch; 008 gibt es dort nicht"
+  "youtube": "vidIQ, 28.12.2026 ca. 21:42, 25 Einträge; übrige Werte vom PC-Abruf (ca. 19:30)",
+  "tiktok": "vidIQ, 28.12.2026 ca. 21:42, 10 Einträge; übrige Werte vom PC-Abruf (ca. 19:30); 004 bleibt beim genauen PC-Wert, vidIQ rundet auf 23500",
+  "instagram": "vidIQ, 28.12.2026 ca. 21:42, 12 Einträge; übrige Werte vom PC-Abruf (ca. 19:30)"
  },
  "hookHinweis": "Hook-Typ für 045, 051, 052, 055 und 059 bis 072 aus der Datei vom 27.12.2026 übernommen (Wochenreview, nicht in hooks.json eingetragen); 073 und r01 noch ohne Hook-Typ.",
  "follower": {
@@ -1915,7 +1913,7 @@
    "hook": "zahl",
    "postedAt": "2026-12-27T12:30",
    "youtube": {
-    "views": 88,
+    "views": 90,
     "likes": 1,
     "comments": 0,
     "url": "https://www.youtube.com/shorts/lryJZMWFbfY"
@@ -1934,7 +1932,7 @@
     "comments": 0,
     "url": "https://www.instagram.com/reel/Dhc011aTGCb/"
    },
-   "total": 1062
+   "total": 1064
   },
   "072-110-stunden-mittagspause": {
    "title": "110 Stunden Mittagspause",
@@ -1972,27 +1970,34 @@
     "comments": 0,
     "url": "https://www.youtube.com/shorts/SyK1VVJC2yU"
    },
-   "tiktok": null,
+   "tiktok": {
+    "views": 77,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7724417072855272726"
+   },
    "instagram": {
     "plays": 121,
     "likes": 0,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhfZ6pXTJ0-/"
    },
-   "total": 143
+   "total": 220
   },
   "r01-121-euro-mehr": {
    "title": "Ab Januar stehen dir 121 Euro mehr zu",
    "hook": null,
    "postedAt": "2026-12-28T19:00",
    "youtube": {
-    "views": 0,
-    "likes": 0,
+    "views": 287,
+    "likes": 2,
     "comments": 0,
     "url": "https://www.youtube.com/shorts/PS3dg3OplcY"
    },
    "tiktok": {
-    "views": 75,
+    "views": 104,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -2000,15 +2005,432 @@
     "url": "https://www.tiktok.com/@lebensrechnung/video/7724416567479405863"
    },
    "instagram": {
-    "plays": 3,
+    "plays": 134,
     "likes": 0,
     "comments": 0,
     "url": "https://www.instagram.com/reel/DhgGXK_vZjW/"
    },
-   "total": 78
+   "total": 525
   }
  },
  "raw": {
+  "youtube": [
+   {
+    "id": "et5D__-e8GY",
+    "title": "Wie viele Stunden arbeitest du für ein neues Handy?",
+    "privacy": "private",
+    "publishedAt": "2026-12-28T18:04:44Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "PS3dg3OplcY",
+    "title": "Mindestlohn 2027: 14,60 € – so viel mehr bekommst du im Monat",
+    "privacy": "public",
+    "publishedAt": "2026-12-28T18:00:38Z",
+    "views": 287,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "bJnbu-SoI3w",
+    "title": "Fitnessstudio-Vertrag kündigen: Was ein alter Vertrag wirklich kostet",
+    "privacy": "private",
+    "publishedAt": "2026-12-28T16:07:05Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "ThjCWSx39A8",
+    "title": "Vier Arbeitstage Abos | Preis in Stunden, Folge 2 #shorts",
+    "privacy": "private",
+    "publishedAt": "2026-12-28T15:56:45Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "7vrzNuno7hA",
+    "title": "Neun Schals im Jahr | Hochgerechnet, Folge 20 #shorts",
+    "privacy": "private",
+    "publishedAt": "2026-12-28T15:54:49Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "SyK1VVJC2yU",
+    "title": "23 Stunden Parkplatzsuche | Hochgerechnet, Folge 19 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-28T11:30:16Z",
+    "views": 22,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "zeghgpHFaAk",
+    "title": "110 Stunden Mittagspause | Hochgerechnet, Folge 18 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-27T18:00:31Z",
+    "views": 836,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "NG8XDG1x9i0",
+    "title": "Schulferien 2027: 63 Ferientage, 30 Urlaubstage – die Rechnung für Eltern",
+    "privacy": "private",
+    "publishedAt": "2026-12-27T16:06:50Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "lryJZMWFbfY",
+    "title": "80 Stunden bis Silvester | Hochgerechnet, Folge 17 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-27T11:30:35Z",
+    "views": 90,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "Lgp8Gnvy0HI",
+    "title": "78 Stunden Supermarkt | Hochgerechnet, Folge 11 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-26T18:00:17Z",
+    "views": 312,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "ldWZ-ivdjds",
+    "title": "Brückentage Ostern 2027: 4 Urlaubstage, 10 Tage frei",
+    "privacy": "private",
+    "publishedAt": "2026-12-26T16:08:54Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "QjQK2PpEyQc",
+    "title": "Ein Kaffee, 15 Minuten | Preis in Stunden, Folge 1 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-26T11:30:21Z",
+    "views": 170,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "as5L2OOahGE",
+    "title": "38 Stunden Wochenende | Schätz mal, Folge 2 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-25T18:00:24Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "z_AAPsac7wg",
+    "title": "52 Sonntage 2027: Zehn Minuten Anruf pro Woche – die Rechnung",
+    "privacy": "private",
+    "publishedAt": "2026-12-25T16:05:51Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "9mhP8ydclYI",
+    "title": "Sechs Tage Frühstück | Hochgerechnet, Folge 9 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-25T11:30:17Z",
+    "views": 480,
+    "likes": 4,
+    "comments": 0
+   },
+   {
+    "id": "X5UqiIsB9Uw",
+    "title": "104 Stunden Spieleabend | Schätz mal, Folge 13 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-24T18:00:03Z",
+    "views": 91,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "SE6XCVEbb-U",
+    "title": "40 Stunden Ampel | Hochgerechnet, Folge 16 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-24T11:30:31Z",
+    "views": 237,
+    "likes": 0,
+    "comments": 0
+   },
+   {
+    "id": "4dt13X7Puns",
+    "title": "220 Stunden Postfach | Hochgerechnet, Folge 15 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-23T18:00:39Z",
+    "views": 225,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "kpI3yht9xag",
+    "title": "Die Fahrt nach Hause | Hochgerechnet, Folge 14 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-23T11:30:05Z",
+    "views": 253,
+    "likes": 2,
+    "comments": 0
+   },
+   {
+    "id": "oXX-0MkVlsM",
+    "title": "Acht Tage Musik | Schätz mal, Folge 12 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-22T18:00:38Z",
+    "views": 215,
+    "likes": 3,
+    "comments": 0
+   },
+   {
+    "id": "0QLlm84VCCA",
+    "title": "43 Stunden Wäsche | Hochgerechnet, Folge 13 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-22T11:30:08Z",
+    "views": 5,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "h1emvssib7g",
+    "title": "Fünf Tage gespart | Schätz mal, Folge 11 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-21T18:00:00Z",
+    "views": 32,
+    "likes": 1,
+    "comments": 0
+   },
+   {
+    "id": "E6VPO_VGJEE",
+    "title": "Drei Tage Nichts | Hochgerechnet, Folge 12 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-21T11:30:34Z",
+    "views": 1024,
+    "likes": 27,
+    "comments": 0
+   },
+   {
+    "id": "rvbKmmYoYPU",
+    "title": "130 Stunden am Tisch | Schätz mal, Folge 10 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-20T18:00:28Z",
+    "views": 1013,
+    "likes": 7,
+    "comments": 0
+   },
+   {
+    "id": "8VC0hzbDk3E",
+    "title": "Zwölf Termine mit dir | Schätz mal, Folge 5 #shorts",
+    "privacy": "public",
+    "publishedAt": "2026-12-19T18:00:24Z",
+    "views": 1013,
+    "likes": 12,
+    "comments": 0
+   }
+  ],
+  "tiktok": [
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7710585578961587488",
+    "caption": "1 % besser pro Tag ist nach einem Jahr rechnerisch das 37-Fache. 📈\nAm Anfang mer",
+    "postedAt": "2026-11-21",
+    "views": 23500,
+    "likes": 48,
+    "comments": 1,
+    "shares": 5,
+    "saves": 6
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7724417072855272726",
+    "caption": "Wer kreist bei dir am längsten? Schick's der Person. 🚗\nHochgerechnet #19\n\nParkpl",
+    "postedAt": "2026-12-28",
+    "views": 77,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7724416567479405863",
+    "caption": "Wer in deinem Umfeld schaut nie auf die Abrechnung? Schick ihr oder ihm das. Ab",
+    "postedAt": "2026-12-28",
+    "views": 104,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7724046894548274471",
+    "caption": "Wer geht heute mit dir raus? Schick's der Person. 🚶\nHochgerechnet #18\nSchon dein",
+    "postedAt": "2026-12-27",
+    "views": 702,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7723944879138835745",
+    "caption": "Wer braucht auch eine Stunde? Schick's der Person. ⏳\nHochgerechnet #17\nBis Silve",
+    "postedAt": "2026-12-27",
+    "views": 730,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7723573543321046311",
+    "caption": "Wär's dir das wert? Ja oder Nein? ☕\nPreis in Stunden #1\nDein Kaffee kostet dich",
+    "postedAt": "2026-12-26",
+    "views": 235,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7723304526517636391",
+    "caption": "Wie viele Stunden planst du für dich? Schreib deine Zahl. 🗓️\nSchätz mal #2\nDu ha",
+    "postedAt": "2026-12-25",
+    "views": 738,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7723202472898055457",
+    "caption": "Wer frühstückt bei dir am längsten? Schick's der Person. 🥐\nHochgerechnet #9\nFrüh",
+    "postedAt": "2026-12-25",
+    "views": 711,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7722933231099661607",
+    "caption": "Wie viele Tage hattest du geschätzt? Schreib deine Zahl. 🎲\nSchätz mal #13\nMittwo",
+    "postedAt": "2026-12-24",
+    "views": 240,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   },
+   {
+    "url": "https://www.tiktok.com/@lebensrechnung/video/7722831651633417511",
+    "caption": "Wer steht bei dir am meisten an Rot? Schick's der Person. 🚦\nHochgerechnet #16\nRe",
+    "postedAt": "2026-12-24",
+    "views": 253,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0
+   }
+  ],
+  "instagram": [
+   {
+    "url": "https://www.instagram.com/reel/DhgGXK_vZjW/",
+    "caption": "Wer in deinem Umfeld schaut nie auf die Abrechnung? Schick ihr oder ihm das. Ab",
+    "postedAt": "2026-12-28",
+    "plays": 134,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhfZ6pXTJ0-/",
+    "caption": "Wer kreist bei dir am längsten? Schick's der Person. 🚗\nHochgerechnet #19\n\nParkpl",
+    "postedAt": "2026-12-28",
+    "plays": 121,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhdiNTJhlL7/",
+    "caption": "Wer geht heute mit dir raus? Schick's der Person. 🚶\nHochgerechnet #18\n\nSchon dei",
+    "postedAt": "2026-12-27",
+    "plays": 363,
+    "likes": 4
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dhc011aTGCb/",
+    "caption": "Wer braucht auch eine Stunde? Schick's der Person. ⏳\nHochgerechnet #17\n\nBis Silv",
+    "postedAt": "2026-12-27",
+    "plays": 244,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dha8yJevUAP/",
+    "caption": "Wer kauft bei dir am meisten ein? Schick's der Person. 🛒\nHochgerechnet #11\n\nIm S",
+    "postedAt": "2026-12-26",
+    "plays": 129,
+    "likes": 1
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhaP7Cgp_5g/",
+    "caption": "Wär's dir das wert? Ja oder Nein? ☕\nPreis in Stunden #1\n\nDein Kaffee kostet dich",
+    "postedAt": "2026-12-26",
+    "plays": 122,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhYYYbHKY7K/",
+    "caption": "Wie viele Stunden planst du für dich? Schreib deine Zahl. 🗓️\nSchätz mal #2\n\nDu h",
+    "postedAt": "2026-12-25",
+    "plays": 135,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhXrIYMp_ZU/",
+    "caption": "Wer frühstückt bei dir am längsten? Schick's der Person. 🥐\nHochgerechnet #9\n\nFrü",
+    "postedAt": "2026-12-25",
+    "plays": 134,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhVzkKPB6R6/",
+    "caption": "Wie viele Tage hattest du geschätzt? Schreib deine Zahl. 🎲\nSchätz mal #13\n\nMittw",
+    "postedAt": "2026-12-24",
+    "plays": 152,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhVGc5HBWBE/",
+    "caption": "Wer steht bei dir am meisten an Rot? Schick's der Person. 🚦\nHochgerechnet #16\n\nR",
+    "postedAt": "2026-12-24",
+    "plays": 115,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhTOz_BxmY0/",
+    "caption": "Wer hat gerade 40 Mails offen? Schick's der Person. 📬\nHochgerechnet #15\n\n9 Uhr,",
+    "postedAt": "2026-12-23",
+    "plays": 128,
+    "likes": 0
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhShoyOoo5r/",
+    "caption": "Wer wartet auf dich zu Hause? Schick's der Person. 🚆\nHochgerechnet #14\n\nDein Weg",
+    "postedAt": "2026-12-23",
+    "plays": 137,
+    "likes": 0
+   }
+  ]
+ },
+ "raw_pc": {
   "youtube": [
    {
     "id": "PS3dg3OplcY",
@@ -3724,5 +4146,10 @@
     "comments": 0
    }
   ]
+ },
+ "quellen_pc": {
+  "tiktok": "TikTok Studio am PC, 28.12.2026 ca. 19:30, 63 Einträge; genaue Werte, 004 stand bisher gerundet auf 23500",
+  "instagram": "Instagram am PC, 28.12.2026 ca. 19:27, 64 Einträge",
+  "youtube": "YouTube Studio am PC, 28.12.2026 ca. 19:30, 63 Einträge; 001 bis 007, 009, 011 bis 013 und 016 jetzt mit YouTube-Werten (in der letzten Datei null), ihr total steigt dadurch; 008 gibt es dort nicht"
  }
 }
