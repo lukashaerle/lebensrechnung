@@ -13,10 +13,11 @@
     "fitnessstudio",
     "lebensrechnung"
   ],
-  "status": "freigegeben-warten",
-  "nur_youtube": true,
+  "status": "eingeplant",
   "retryAfter": "2026-12-28T16:00:00Z",
   "postIdTikTokInstagram": "7649d5a0-4835-443f-8da1-f72f0942adc8",
   "style": "rechnung",
-  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten."
+  "notiz": "Freigegeben von Lukas am 22.12.2026 in der App. TikTok und Instagram sind schon eingeplant (postIdTikTokInstagram). Es fehlt nur YouTube: ab retryAfter mit dem 4K-Video einplanen, eins pro Tag und erst abends, damit die zwei Tagesvideos beim YouTube-Tageslimit Vorrang haben. Keine Freigabe-Nachricht in Slack vorhanden, also dort nichts antworten.",
+  "postId": "d99fb223-aa34-4dc6-a11d-dc330453a430",
+  "youtubePostId": "d99fb223-aa34-4dc6-a11d-dc330453a430"
 }
