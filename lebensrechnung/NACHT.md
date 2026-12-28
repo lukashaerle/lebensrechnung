@@ -88,12 +88,12 @@ nichts lesen, nichts in andere Kanäle oder Direktnachrichten schreiben, niemals
    **YouTube:** <yt_title>
    ><yt_text, gekürzt auf die ersten 3 Zeilen>
 
-   ✅ = so einplanen · ❌ = nicht posten · Änderungswunsch als Antwort im Thread
+   Freigabe kommt gesammelt in der Claude-App · ❌ = nicht posten · Änderungswunsch als Antwort im Thread
    Freigabe-ID: <id>
    ```
    (Der Slack-Connector nutzt normales Markdown: **fett**. Die Webhook-Nachrichten nutzen *fett*.)
    Dies ist der einzige erlaubte Einsatz des Slack-Connectors außer dem Notfall-Weg aus Abschnitt 5.
 3. Zum Schluss eine Bot-Nachricht per `$SLACK_WEBHOOK_LR_UPLOADS` – OHNE Erwähnung von Lukas (keine Push-Nachricht in der Nacht):
    `*Bereit für die Sammel-Freigabe:* „<Titel 1>“ (<time>) und „<Titel 2>“ (<time>) – kommen um 07:30 in die Sammel-Freigabe.`
-   Seit 01.12.2026 gibt Lukas alle Videos aller Kanäle einmal am Tag frei (Aufgabe „SAMMEL-FREIGABE 07:30“). Diese setzt das ✅ unter die Videos;
-   eingeplant wird danach wie bisher automatisch vom Mac (Aufgabe „Lebensrechnung Freigabe“).
+   Seit 01.12.2026 gibt Lukas alle Videos aller Kanäle einmal am Tag frei (Aufgabe „SAMMEL-FREIGABE 07:30“). Seit 28.12.2026 plant
+   diese Aufgabe die Videos nach seinem Ok selbst auf TikTok, YouTube und Instagram ein (am Windows-PC). Ein ✅ in Slack löst nichts mehr aus und wird nicht mehr gesetzt.
