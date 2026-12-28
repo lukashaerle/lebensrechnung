@@ -1,0 +1,261 @@
+{
+ "id": "081-1825-neue-woerter",
+ "title": "1825 neue Wörter",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 5 Wörter, 5 Min.",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 17
+ },
+ "hooks": [
+  "Nur 5 Wörter am Tag, und du lernst 1825.",
+  "Du brauchst nur 5 Minuten nach dem Essen.",
+  "Du lernst nach dem Essen nur 5 Wörter."
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 3,
+  "klar": 5,
+  "teilen": 3
+ },
+ "scenes": [
+  {
+   "vo": "Du lernst nach dem Essen nur 5 Wörter.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du lernst",
+     "nach dem Essen",
+     "nur *5 Wörter.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele es im Jahr sind. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Jeden Tag 5 Wörter, in 5 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 5,
+    "unit": "Wörter am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Minuten"
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 1825 neue Wörter.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*1825 neue*",
+     "*Wörter.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Dafür brauchst du 1825 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1825,
+    "unit": "Minuten im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das sind gut 30 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "1825 Minuten",
+      "value": "gut 30 Stunden",
+      "hi": true
+     },
+     {
+      "label": "Pro Tag",
+      "value": "5 Minuten"
+     }
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "left"
+   },
+   "key": "30",
+   "stamp": "NUR 30 STD"
+  },
+  {
+   "vo": "Lässt du 65 Tage aus, sind es 1500 Wörter.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "Jeden Tag",
+      "value": 1825
+     },
+     {
+      "label": "Mit 65 Pausen",
+      "value": 1500,
+      "hi": true
+     }
+    ],
+    "unit": ""
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "1500"
+  },
+  {
+   "vo": "In drei Jahren sind es 5475 Wörter.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Jahr",
+      "value": 1825
+     },
+     {
+      "label": "2 Jahre",
+      "value": 3650
+     },
+     {
+      "label": "3 Jahre",
+      "value": 5475
+     }
+    ],
+    "show": 3,
+    "unit": "Wörter"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Klar: Das zählt nur die Menge, Wiederholen kommt dazu.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Gerechnet",
+      "value": "nur die Menge"
+     },
+     {
+      "label": "Dazu kommt",
+      "value": "Wiederholen",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   },
+   "key": "Wiederholen",
+   "stamp": "NUR MENGE"
+  },
+  {
+   "vo": "Such dir heute fünf Wörter aus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Such dir heute",
+     "*fünf Wörter* aus."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Wörter hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Wörter",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
