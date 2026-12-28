@@ -1,5 +1,11 @@
 # Messen und Lernen (Lebensrechnung, seit 05.12.2026)
 
+> **ZAHLEN SEIT 28.12.2026 VOM WINDOWS-PC.** Die tägliche „Tagesauswertung“ am MacBook gibt es nicht mehr, Lukas will die
+> Auswertung nur noch einmal pro Woche. Sonntags um 21:06 Uhr liest die Aufgabe „LEBENSRECHNUNG Zahlen der Woche – PC“ die Aufrufe
+> direkt in YouTube Studio, TikTok Studio und Instagram und schreibt `stats/<Datum>.json`. Die Wochenreview nimmt zuerst diese
+> Datei und fragt Apify nur nach dem, was dort fehlt. Auf YouTube ist die Adresse `@lebensrechnung` nicht unser Kanal
+> (Apify fand sie am 27.12. nicht): immer die Kanal-ID `UCNlMhNEt0RR8onPVmdna6nQ` benutzen.
+
 Gilt für die tägliche Tagesreview, die `lebensrechnung/tipps.json` schreibt. Gemessen wird mit den Zahlen in
 `lebensrechnung/stats/`; beworbene Aufrufe (`hooks.json` → `beworben`) zählen nie mit.
 
