@@ -1,0 +1,27 @@
+== 077-tag-zehntausend | start 2026-12-29T01:11:08Z | Linux x86_64, 4 cpus
+  s10 25.81-27.55  Ein normaler Tag kann ein Fest sein.
+  s11 27.81-29.64  Ein Datumsrechner zeigt dir deinen Tag.
+  s12 29.81-31.35  Wann ist dein Tag zehntausend?
+  s13 31.56-32.17  Und denk dran:
+ton: fertig in 14 s
+CUTS   13 sentences | loudest sound right outside a cut: -73 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -78 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.0 and -13.6 dBFS (middle -14.8)
+FLOW   pauses between sentences 0.14 to 0.58 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'Jahren.' 0.32 s, s02 after 'Drei,' 0.37 s, s02 after 'zwei,' 0.38 s, s07 after 'Beispiel:' 0.34 s
+hoerpruefung: ok
+laenge: 34.0 s (2040 Bilder)
+HOOK-ENDE 2.3 s
+SAFE ZONE  26 stills | all clear
+GLITCH 077-tag-zehntausend-1080p.mp4: none of 2040 frames broken
+full hd: fertig in 305 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 240 frames broken
+GLITCH 077-tag-zehntausend-4K.mp4: none of 2040 frames broken
+4k: fertig in 1150 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=34.005000|size=11181522 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=34.000000|size=36157975 
+== 077-tag-zehntausend | fertig 2026-12-29T01:35:59Z
