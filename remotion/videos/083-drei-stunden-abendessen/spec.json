@@ -1,0 +1,313 @@
+{
+ "id": "083-drei-stunden-abendessen",
+ "title": "Drei Stunden für ein Abendessen",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 15 € netto pro Stunde",
+ "serie": {
+  "name": "Preis in Stunden",
+  "folge": 3
+ },
+ "hooks": [
+  "Ein Essen für 45 Euro kostet dich 3 Stunden.",
+  "Rechne mal: 45 Euro sind 3 Stunden Arbeit.",
+  "Du zahlst für ein Essen 3 Stunden Arbeit."
+ ],
+ "hookText": [
+  "45 € Essen",
+  "= *3 Stunden*"
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Ein Essen für 45 Euro kostet dich 3 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 3,
+    "unit": "Stunden Arbeit",
+    "top": "ESSEN"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "3"
+  },
+  {
+   "vo": "Bei 15 Euro netto pro Stunde Arbeit.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Essen zu zweit",
+      "value": "45 €"
+     },
+     {
+      "label": "Dein Lohn",
+      "value": "15 € pro Stunde",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "15"
+  },
+  {
+   "vo": "Das ist über ein Drittel Arbeitstag.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 8,
+    "hi": 3,
+    "cols": 8,
+    "label": "Arbeitstag",
+    "hiLabel": "fürs Essen"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "Drittel"
+  },
+  {
+   "vo": "Dafür sitzt du 2,5 Stunden am Tisch.",
+   "head": "",
+   "graphic": {
+    "kind": "bars",
+    "bars": [
+     {
+      "label": "Arbeit",
+      "value": 3,
+      "hi": true
+     },
+     {
+      "label": "Am Tisch",
+      "value": 2.5
+     }
+    ],
+    "unit": "h",
+    "decimals": 1
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "2,5"
+  },
+  {
+   "vo": "Pro Stunde am Tisch 1,2 Stunden Arbeit.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Pro Stunde",
+     "am Tisch",
+     "*1,2 Stunden Arbeit.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true,
+   "key": "1,2"
+  },
+  {
+   "vo": "Ein Abend kostet dich 3 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Abend",
+      "value": 3
+     },
+     {
+      "label": "4 Abende",
+      "value": 12
+     },
+     {
+      "label": "12 Abende",
+      "value": 36
+     }
+    ],
+    "show": 1,
+    "unit": "h",
+    "title": "Essen im Jahr",
+    "limit": {
+     "value": 8,
+     "label": "1 Arbeitstag"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Vier Abende sind schon 12 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Abend",
+      "value": 3
+     },
+     {
+      "label": "4 Abende",
+      "value": 12
+     },
+     {
+      "label": "12 Abende",
+      "value": 36
+     }
+    ],
+    "show": 2,
+    "unit": "h",
+    "title": "Essen im Jahr",
+    "limit": {
+     "value": 8,
+     "label": "1 Arbeitstag"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zwölf Abende im Jahr sind 36 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Abend",
+      "value": 3
+     },
+     {
+      "label": "4 Abende",
+      "value": 12
+     },
+     {
+      "label": "12 Abende",
+      "value": 36
+     }
+    ],
+    "show": 3,
+    "unit": "h",
+    "title": "Essen im Jahr",
+    "limit": {
+     "value": 8,
+     "label": "1 Arbeitstag"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 4,5 volle Arbeitstage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*4,5 volle*",
+     "*Arbeitstage.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Klar: Das rechnet nur um, du entscheidest selbst.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Das Video",
+      "value": "rechnet nur um"
+     },
+     {
+      "label": "Entscheiden",
+      "value": "tust du",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   },
+   "key": "selbst"
+  },
+  {
+   "vo": "Lad jemanden ein, der es wert ist.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Lad jemanden ein,",
+     "der es",
+     "*wert ist.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wär's dir das wert?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wär's dir",
+     "das *wert?*"
+    ],
+    "chip": "Ja oder Nein?"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

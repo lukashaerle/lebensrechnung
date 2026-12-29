@@ -1,0 +1,290 @@
+{
+ "id": "082-1000-tage",
+ "title": "1000 Tage",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 15 Minuten am Tag",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 23
+ },
+ "hooks": [
+  "Heute beginnt Tag 1 von 1000.",
+  "Du hast 1000 Tage, heute ist der erste.",
+  "Nur 15 Minuten am Tag, 1000 Tage lang."
+ ],
+ "hookText": [
+  "Heute ist *Tag 1*",
+  "von 1000"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du hast 1000 Tage, heute ist der erste.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 1000,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "key": "1000"
+  },
+  {
+   "vo": "Dafür reichen 15 Minuten am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 15,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "15"
+  },
+  {
+   "vo": "Egal ob Gitarre, Laufen oder Schreiben.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Gitarre",
+      "value": "15 Min."
+     },
+     {
+      "label": "Laufen",
+      "value": "15 Min."
+     },
+     {
+      "label": "Schreiben",
+      "value": "15 Min.",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "Schreiben"
+  },
+  {
+   "vo": "Nach 100 Tagen sind das 25 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "100 Tage",
+      "value": 25
+     },
+     {
+      "label": "1 Jahr",
+      "value": 91
+     },
+     {
+      "label": "1000 Tage",
+      "value": 250
+     }
+    ],
+    "show": 1,
+    "unit": "h",
+    "title": "15 Min. pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Nach einem Jahr gut 91 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "100 Tage",
+      "value": 25
+     },
+     {
+      "label": "1 Jahr",
+      "value": 91
+     },
+     {
+      "label": "1000 Tage",
+      "value": 250
+     }
+    ],
+    "show": 2,
+    "unit": "h",
+    "title": "15 Min. pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Nach 1000 Tagen sind es 250 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "100 Tage",
+      "value": 25
+     },
+     {
+      "label": "1 Jahr",
+      "value": 91
+     },
+     {
+      "label": "1000 Tage",
+      "value": 250
+     }
+    ],
+    "show": 3,
+    "unit": "h",
+    "title": "15 Min. pro Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "250 STUNDEN"
+  },
+  {
+   "vo": "Das sind über 10 Tage am Stück.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "über *10 Tage*",
+     "am Stück."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Bis Tag 1000 sind es nur 2,7 Jahre.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 2.7,
+    "decimals": 1,
+    "unit": "Jahre"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das erste Jahr ist erst ein Drittel davon.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 36.5,
+    "center": "36,5 %"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "Drittel"
+  },
+  {
+   "vo": "Klar: Das ist nur gerechnet, kein Versprechen.",
+   "head": "",
+   "graphic": {
+    "kind": "chips",
+    "items": [
+     {
+      "label": "Gerechnet",
+      "value": "nur Zeit"
+     },
+     {
+      "label": "Offen",
+      "value": "dein Alltag",
+      "hi": true
+     }
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "left"
+   },
+   "key": "Versprechen"
+  },
+  {
+   "vo": "Such dir heute etwas für 15 Minuten aus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Such dir heute",
+     "etwas für",
+     "*15 Minuten* aus."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer startet mit dir bei Tag 1?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer startet",
+     "mit dir bei",
+     "*Tag 1?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
