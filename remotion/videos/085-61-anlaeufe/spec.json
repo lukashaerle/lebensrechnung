@@ -1,0 +1,214 @@
+{
+ "id": "085-61-anlaeufe",
+ "title": "61 Anläufe",
+ "style": "punch",
+ "regeln": 2,
+ "note": "Kalender 2027",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 18
+ },
+ "hooks": [
+  "Nur Neujahr? Du hast 61 Anläufe.",
+  "Du hast 2027 noch 61 Anläufe.",
+  "Du verpasst nichts: 61 Anläufe in 2027."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Nur Neujahr? Du hast 61 Anläufe.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Nur *Neujahr?*",
+     "Du hast 61",
+     "Anläufe."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, wie viele Anläufe. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Das Jahr 2027 hat genau 52 Montage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 52,
+    "unit": "Montage 2027"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Dazu kommen noch 12 Monatserste.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 12,
+    "label": "",
+    "caption": "Monatserste"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Drei davon sind schon Montage, also bleiben neun.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 25,
+    "center": "3 von 12"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "neun"
+  },
+  {
+   "vo": "52 Montage plus 9 neue Monatserste.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "52",
+     "label": "Montage"
+    },
+    "right": {
+     "value": "9",
+     "label": "Monatserste"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "9"
+  },
+  {
+   "vo": "Das sind zusammen 61 Anläufe.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "zusammen",
+     "*61 Anläufe.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Bis zum nächsten Montag sind es höchstens 7 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 7,
+    "unit": "Tage",
+    "top": "MONTAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "NEU START"
+  },
+  {
+   "vo": "Ein Fehlstart ist nur eine kurze Pause.",
+   "head": "",
+   "graphic": {
+    "kind": "grid",
+    "total": 61,
+    "hi": 61,
+    "cols": 10,
+    "label": "Anläufe 2027"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Wenn es heute nicht klappt: nächster Montag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wenn es heute",
+     "nicht klappt:",
+     "*nächster Montag.*"
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

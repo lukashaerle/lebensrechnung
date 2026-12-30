@@ -1,0 +1,264 @@
+{
+ "id": "084-vierfache-vorfreude",
+ "title": "Vierfache Vorfreude",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 8 Wochen vorher",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 24
+ },
+ "hooks": [
+  "Du freust dich schon 56 Tage auf Urlaub.",
+  "Du freust dich schon 56 Tage auf 14.",
+  "Schon 56 Tage Vorfreude für 14 Tage Urlaub."
+ ],
+ "hookText": [
+  "56 Tage",
+  "*Vorfreude*"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du freust dich schon 56 Tage auf Urlaub.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 56,
+    "unit": "Tage Vorfreude",
+    "top": "VORFREUDE"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "56"
+  },
+  {
+   "vo": "Du buchst acht Wochen vorher, er dauert 14 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "compare",
+    "left": {
+     "value": "8 Wochen",
+     "label": "Vorfreude"
+    },
+    "right": {
+     "value": "14 Tage",
+     "label": "Urlaub"
+    },
+    "hi": "right"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "14",
+   "hold": 0.25
+  },
+  {
+   "vo": "Acht Wochen bis zur Abreise.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 8,
+    "unit": "Wochen",
+    "top": "WOCHE"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "key": "Acht"
+  },
+  {
+   "vo": "Acht mal sieben Tage sind 56 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 56,
+    "unit": "Tage bis zur Abreise"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Der Urlaub dauert 14 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Urlaub",
+      "value": 14
+     },
+     {
+      "label": "Vorfreude",
+      "value": 56
+     },
+     {
+      "label": "4 Pläne",
+      "value": 224
+     }
+    ],
+    "show": 1,
+    "unit": "Tage",
+    "title": "Tage im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Die Vorfreude dauert 56 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Urlaub",
+      "value": 14
+     },
+     {
+      "label": "Vorfreude",
+      "value": 56
+     },
+     {
+      "label": "4 Pläne",
+      "value": 224
+     }
+    ],
+    "show": 2,
+    "unit": "Tage",
+    "title": "Tage im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Das ist viermal so lang.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das ist",
+     "*viermal*",
+     "so lang."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Vier solche Pläne im Jahr sind zusammen 224 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 224,
+    "unit": "Tage Vorfreude"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "224 TAGE"
+  },
+  {
+   "vo": "Das sind gut sieben Monate mit etwas vor dir.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind gut",
+     "*sieben Monate*",
+     "mit etwas vor dir."
+    ],
+    "invert": true
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Oder ein Treffen, ein Konzert, ein Wochenende.",
+   "head": "",
+   "graphic": {
+    "kind": "blocks",
+    "n": 3,
+    "hi": 3,
+    "label": "Treffen, Konzert, Wochenende"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "right"
+   },
+   "key": "Wochenende"
+  },
+  {
+   "vo": "Plane heute etwas, worauf du dich freust.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Plane heute etwas,",
+     "worauf du",
+     "dich *freust.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wen nimmst du mit?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wen nimmst",
+     "du *mit?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
