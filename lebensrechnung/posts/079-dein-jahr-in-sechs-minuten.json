@@ -15,6 +15,8 @@
     "hochgerechnet",
     "lebensrechnung"
   ],
-  "status": "freigabe-angefragt",
-  "style": "punch"
+  "status": "eingeplant",
+  "style": "punch",
+  "youtube": "https://youtube.com/shorts/dPD0a0G5yS0",
+  "weg": "chrome-pc"
 }
