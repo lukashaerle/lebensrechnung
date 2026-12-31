@@ -1,0 +1,26 @@
+== 080-25-stunden-kleiderschrank | start 2026-12-31T01:11:28Z | Linux x86_64, 4 cpus
+  s10 21.06-23.34  Über 12 Arbeitstage nur fürs Überlegen.
+  s11 23.56-25.68  Der Trick: Leg abends dein Outfit raus.
+  s12 25.81-27.28  Wer steht am längsten vorm Schrank?
+  s13 27.56-28.17  Und denk dran:
+ton: fertig in 17 s
+CUTS   13 sentences | loudest sound right outside a cut: -71 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -76 dB
+WORDS  skipped, no recognition model here (LocalEntryNotFoundError)
+LEVEL  sentences between -16.1 and -14.6 dBFS (middle -15.0)
+FLOW   pauses between sentences 0.11 to 0.50 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s11 after 'Trick:' 0.25 s
+hoerpruefung: ok
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.3 s
+SAFE ZONE  26 stills | all clear
+GLITCH 080-25-stunden-kleiderschrank-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 308 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 080-25-stunden-kleiderschrank-4K.mp4: none of 1800 frames broken
+4k: fertig in 1149 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10142062 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=32861401 
+== 080-25-stunden-kleiderschrank | fertig 2026-12-31T01:36:30Z
