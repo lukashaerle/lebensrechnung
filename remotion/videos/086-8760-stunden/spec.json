@@ -1,0 +1,251 @@
+{
+ "id": "086-8760-stunden",
+ "title": "8760 Stunden",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 8 h Schlaf/Arbeit",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 19
+ },
+ "hooks": [
+  "Du hast 2027 nur 8760 Stunden.",
+  "Du hast 2027 schon 8760 Stunden.",
+  "Von 8760 Stunden gehören dir nur wenige."
+ ],
+ "hookText": [
+  "*8760* Stunden",
+  "hast du 2027"
+ ],
+ "bewertung": {
+  "hook": 4,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du hast 2027 nur 8760 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 8760,
+    "unit": "Stunden in 2027"
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "key": "8760"
+  },
+  {
+   "vo": "Schätz mal, wie viele gehören dir? Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Bei 8 Stunden Schlaf sind es 2920 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Schlaf",
+      "value": 2920
+     },
+     {
+      "label": "Arbeit",
+      "value": 1760
+     },
+     {
+      "label": "Rest",
+      "value": 4080
+     }
+    ],
+    "show": 1,
+    "unit": "h",
+    "title": "Abzüge"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Dazu 220 Arbeitstage, das sind 1760 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Schlaf",
+      "value": 2920
+     },
+     {
+      "label": "Arbeit",
+      "value": 1760
+     },
+     {
+      "label": "Rest",
+      "value": 4080
+     }
+    ],
+    "show": 2,
+    "unit": "h",
+    "title": "Abzüge"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Dann bleiben dir noch 4080 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Dann bleiben",
+     "dir noch",
+     "*4080 Stunden.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Das ist fast die Hälfte des Jahres.",
+   "head": "",
+   "graphic": {
+    "kind": "ring",
+    "percent": 47,
+    "center": "47 %"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "key": "Hälfte"
+  },
+  {
+   "vo": "Haushalt und Wege kosten 3 Stunden am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 3,
+    "unit": "Stunden am Tag"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Im Jahr sind das 1095 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 1095,
+    "unit": "Stunden im Jahr"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Es bleiben 2985 Stunden, rund 124 Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 0,
+    "to": 124,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Im Schnitt sind das gut 8 Stunden am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 8.2,
+    "decimals": 1,
+    "unit": "Stunden am Tag"
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "right"
+   },
+   "key": "8"
+  },
+  {
+   "vo": "Unter der Woche weniger, am Wochenende mehr.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Unter der Woche",
+     "*weniger,*",
+     "am Wochenende",
+     "*mehr.*"
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "invert": true
+  },
+  {
+   "vo": "Wie viele hattest du geschätzt?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele",
+     "hattest du",
+     "*geschätzt?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
