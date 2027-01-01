@@ -1,0 +1,33 @@
+== 081-1825-neue-woerter | start 2027-01-01T01:17:03Z | Linux x86_64, 4 cpus
+  s10 26.81-29.75  Klar: Das zählt nur die Menge, Wiederholen kommt dazu.
+  s11 30.06-31.62  Such dir heute fünf Wörter aus.
+  s12 31.81-33.27  Wie viele Wörter hattest du geschätzt?
+  s13 33.56-34.23  Und denk dran:
+ton: fertig in 18 s
+CUTS   13 sentences | loudest sound right outside a cut: -22 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -51 dB
+WORDS  80 of 86 script words heard, each sentence listened to on its own | words the recognition was unsure about: none
+LEVEL  sentences between -15.9 and -13.7 dBFS (middle -15.3)
+FLOW   pauses between sentences 0.11 to 0.44 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s02 after 'sind.' 0.33 s, s02 after 'Drei,' 0.30 s, s02 after 'zwei,' 0.34 s, s03 after 'Wörter,' 0.16 s, s10 after 'Klar:' 0.22 s, s10 after 'Menge,' 0.14 s
+hoerpruefung: bitte anhoeren
+  - s02: script 'Schätz mal, wie viele es im Jahr sind. Drei, zwei, eins.' | heard 'Schätzt mal, wie viele es im Jahr sind. 3, 2, 1.'
+  - s05: script 'Das sind 1825 neue Wörter.' | heard 'Das sind 1 .825 neue Wörter.'
+  - s06: script 'Dafür brauchst du 1825 Minuten.' | heard 'Dafür brauchst du 1 .825 Minuten.'
+  - s08: script 'Lässt du 65 Tage aus, sind es 1500 Wörter.' | heard 'Lest du 65 Tage aus, sind es 1500 Wörter.'
+  - s09: script 'In drei Jahren sind es 5475 Wörter.' | heard 'In drei Jahren sind es 5 .475 Wörter.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran.'
+laenge: 36.0 s (2160 Bilder)
+HOOK-ENDE 2.1 s
+SAFE ZONE  26 stills | all clear
+GLITCH 081-1825-neue-woerter-1080p.mp4: none of 2160 frames broken
+full hd: fertig in 333 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH c003.mov: none of 360 frames broken
+GLITCH 081-1825-neue-woerter-4K.mp4: none of 2160 frames broken
+4k: fertig in 1387 s (4 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=36.011000|size=12124218 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=36.000000|size=39281611 
+== 081-1825-neue-woerter | fertig 2027-01-01T01:46:42Z
