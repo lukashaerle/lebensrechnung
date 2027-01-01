@@ -1,0 +1,252 @@
+{
+ "id": "087-12-stunden-winterjacke",
+ "title": "Zwölf Stunden Winterjacke",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 4 × 2 min, 90 Tage",
+ "serie": {
+  "name": "Hochgerechnet",
+  "folge": 25
+ },
+ "hooks": [
+  "7:20 Uhr. Schon wieder fehlt dein Handschuh.",
+  "Jeden Winter ziehst du dich 12 Stunden an.",
+  "Du verlierst im Winter 12 Stunden an der Tür."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 4,
+  "klar": 5,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "7:20 Uhr. Schon wieder fehlt dein Handschuh.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "7:20 Uhr.",
+     "Schon wieder fehlt",
+     "dein *Handschuh.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Am Ende kostet es dich 12 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 12,
+    "unit": "Stunden im Winter"
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "right"
+   },
+   "key": "12",
+   "hold": 0.25
+  },
+  {
+   "vo": "Jacke, Schal, Mütze, Handschuhe.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Jacke, Schal,",
+     "*Mütze,*",
+     "*Handschuhe.*"
+    ]
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Vier Mal am Tag an- und ausziehen.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 4,
+    "unit": "Mal am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Jedes Mal 2 Minuten, also 8 Minuten am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 8,
+    "unit": "Minuten am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "key": "8"
+  },
+  {
+   "vo": "Mal 90 Wintertage.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 90,
+    "unit": "Wintertage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 720 Minuten.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 720,
+    "unit": "Minuten im Winter"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "WEG"
+  },
+  {
+   "vo": "Also 12 Stunden, ein halber Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Also *12 Stunden,*",
+     "ein halber Tag."
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Mit zwei Kindern sind es 36 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "Allein",
+      "value": 12
+     },
+     {
+      "label": "2 Kinder",
+      "value": 36
+     }
+    ],
+    "show": 2,
+    "unit": "h",
+    "limit": {
+     "value": 24,
+     "label": "1 Tag"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zehn Winter allein: 120 Stunden.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 120,
+    "unit": "Stunden in 10 Wintern"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   },
+   "stamp": "5 TAGE"
+  },
+  {
+   "vo": "Das sind 5 ganze Tage.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Das sind",
+     "*5 ganze*",
+     "*Tage.*"
+    ]
+   },
+   "figure": {
+    "pose": "slump",
+    "place": "center"
+   },
+   "invert": true
+  },
+  {
+   "vo": "Der Trick: Jeder Handschuh hat einen Platz.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Der Trick:",
+     "Jeder Handschuh",
+     "hat *einen Platz.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wer sucht bei dir morgens Handschuhe?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wer sucht",
+     "bei dir morgens",
+     "*Handschuhe?*"
+    ],
+    "chip": "Schick's der Person"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}

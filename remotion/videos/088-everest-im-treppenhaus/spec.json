@@ -1,0 +1,259 @@
+{
+ "id": "088-everest-im-treppenhaus",
+ "title": "Der Everest im Treppenhaus",
+ "style": "punch",
+ "regeln": 2,
+ "note": "angenommen: 4. Stock, 2 × am Tag",
+ "serie": {
+  "name": "Schätz mal",
+  "folge": 20
+ },
+ "hooks": [
+  "Du steigst 2027 schon auf den Everest.",
+  "Du steigst dieses Jahr auf den Everest.",
+  "2027 steigst du gratis auf den Everest."
+ ],
+ "bewertung": {
+  "hook": 5,
+  "rechnung": 5,
+  "bild": 4,
+  "bitte": 4,
+  "schluss": 4,
+  "neu": 5,
+  "klar": 4,
+  "teilen": 4
+ },
+ "scenes": [
+  {
+   "vo": "Du steigst 2027 schon auf den Everest.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Du steigst",
+     "2027 schon auf",
+     "den *Everest.*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Schätz mal, an welchem Tag. Drei, zwei, eins.",
+   "head": "",
+   "graphic": {
+    "kind": "countdown"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   },
+   "hold": 0.25
+  },
+  {
+   "vo": "Vierter Stock sind 72 Stufen.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 72,
+    "unit": "Stufen hoch"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zwei Mal am Tag, jede Stufe 17 Zentimeter hoch.",
+   "head": "",
+   "graphic": {
+    "kind": "tally",
+    "to": 2,
+    "unit": "Mal am Tag"
+   },
+   "figure": {
+    "pose": "phone",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Das sind 24,5 Meter am Tag.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 24.5,
+    "decimals": 1,
+    "unit": "Meter am Tag"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Mal 365 Tage im Jahr.",
+   "head": "",
+   "graphic": {
+    "kind": "flip",
+    "from": 1,
+    "to": 365,
+    "unit": "Tage",
+    "top": "TAG"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Einmal am Tag sind es 4468 Meter.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Mal",
+      "value": 4468
+     },
+     {
+      "label": "2 Mal",
+      "value": 8935
+     }
+    ],
+    "show": 1,
+    "unit": "m",
+    "limit": {
+     "value": 8849,
+     "label": "Everest"
+    }
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   }
+  },
+  {
+   "vo": "Zwei Mal am Tag sind es 8935 Meter.",
+   "head": "",
+   "graphic": {
+    "kind": "rise",
+    "bars": [
+     {
+      "label": "1 Mal",
+      "value": 4468
+     },
+     {
+      "label": "2 Mal",
+      "value": 8935
+     }
+    ],
+    "show": 2,
+    "unit": "m",
+    "limit": {
+     "value": 8849,
+     "label": "Everest"
+    }
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "left"
+   }
+  },
+  {
+   "vo": "Der Everest ist 8849 Meter hoch.",
+   "head": "",
+   "graphic": {
+    "kind": "counter",
+    "to": 8849,
+    "unit": "Meter Everest"
+   },
+   "figure": {
+    "pose": "stand",
+    "place": "right"
+   },
+   "stamp": "GIPFEL"
+  },
+  {
+   "vo": "Am Tag 362 stehst du oben.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Am *Tag 362*",
+     "stehst du oben."
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   },
+   "drop": true
+  },
+  {
+   "vo": "Rechnerisch ein ganzer Berg im Treppenhaus.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Rechnerisch",
+     "ein ganzer *Berg*",
+     "im Treppenhaus."
+    ]
+   },
+   "figure": {
+    "pose": "think",
+    "place": "center"
+   },
+   "invert": true
+  },
+  {
+   "vo": "Nimm heute einmal die Treppe.",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Nimm heute",
+     "einmal die",
+     "*Treppe.*"
+    ]
+   },
+   "figure": {
+    "pose": "proud",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Wie viele Stufen hat dein Treppenhaus?",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Wie viele Stufen",
+     "hat dein",
+     "*Treppenhaus?*"
+    ],
+    "chip": "Schreib deine Zahl"
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  },
+  {
+   "vo": "Und denk dran:",
+   "head": "",
+   "graphic": {
+    "kind": "statement",
+    "lines": [
+     "Und *denk dran:*"
+    ]
+   },
+   "figure": {
+    "pose": "look",
+    "place": "center"
+   }
+  }
+ ]
+}
