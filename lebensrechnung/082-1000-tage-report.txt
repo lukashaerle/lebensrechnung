@@ -1,0 +1,30 @@
+== 082-1000-tage | start 2027-01-02T02:09:02Z | Linux x86_64, 4 cpus
+  s10 21.81-24.05  Klar: Das ist nur gerechnet, kein Versprechen.
+  s11 24.31-26.49  Such dir heute etwas für 15 Minuten aus.
+  s12 26.81-28.28  Wer startet mit dir bei Tag 1?
+  s13 28.56-29.18  Und denk dran:
+ton: fertig in 17 s
+CUTS   13 sentences | loudest sound right outside a cut: -66 dB (silence is below -60)
+EDGES  loudest level at a sentence edge in the finished track: -76 dB
+WORDS  84 of 88 script words heard, each sentence listened to on its own | words the recognition was unsure about: s01 '1' (0.39), s07 'zehn' (0.45)
+LEVEL  sentences between -16.5 and -13.9 dBFS (middle -15.1)
+FLOW   pauses between sentences 0.11 to 0.34 s | moved: none | sped up: none | pauses shortened: none
+PAUSES inside sentences: s10 after 'Klar:' 0.18 s
+hoerpruefung: bitte anhoeren
+  - s01: script 'Du hast 1000 Tage, heute ist der erste.' | heard 'Du hast 1 .000 Tage. Heute ist der erste.'
+  - s06: script 'Nach 1000 Tagen sind es 250 Stunden.' | heard 'Nach 1 .000 Tagen sind es 250 Stunden.'
+  - s08: script 'Bis Tag 1000 sind es nur 2,7 Jahre.' | heard 'Bis Tag 1000 sind es nur 2 ,7 Jahre.'
+  - s13: script 'Und denk dran:' | heard 'und denkt dran.'
+laenge: 30.0 s (1800 Bilder)
+HOOK-ENDE 2.7 s
+SAFE ZONE  26 stills | all clear
+GLITCH 082-1000-tage-1080p.mp4: none of 1800 frames broken
+full hd: fertig in 296 s
+GLITCH c000.mov: none of 600 frames broken
+GLITCH c001.mov: none of 600 frames broken
+GLITCH c002.mov: none of 600 frames broken
+GLITCH 082-1000-tage-4K.mp4: none of 1800 frames broken
+4k: fertig in 1112 s (3 abschnitte, einmal kodiert)
+stream|codec_name=h264|width=1080|height=1920 stream|codec_name=aac format|duration=30.016000|size=10089874 
+stream|codec_name=h264|width=2160|height=3840 stream|codec_name=aac format|duration=30.000000|size=32167344 
+== 082-1000-tage | fertig 2027-01-02T02:33:21Z
